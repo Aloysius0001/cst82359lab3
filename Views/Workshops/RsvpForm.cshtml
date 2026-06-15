@@ -1,0 +1,36 @@
+﻿@model Lab3.Models.Rsvp
+
+<h2>Workshop Registration</h2>
+
+<form asp-action="Confirm" method="post">
+
+    <div class="mb-3">
+        <label asp-for="FullName"></label>
+        <input asp-for="FullName" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="WorkshopTitle"></label>
+
+        <select asp-for="WorkshopTitle" class="form-control">
+            <option>Routing Basics</option>
+            <option>EF Core Intro</option>
+            <option>Razor Essentials</option>
+        </select>
+    </div>
+
+    <div class="form-check mb-3">
+        <input asp-for="NeedsAccommodation"
+               class="form-check-input" />
+
+        <label asp-for="NeedsAccommodation"
+               class="form-check-label">
+            Need Accommodation
+        </label>
+    </div>
+
+    <button type="submit" class="btn btn-primary">
+        Submit RSVP
+    </button>
+
+</form>

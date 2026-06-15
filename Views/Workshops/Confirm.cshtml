@@ -1,0 +1,31 @@
+﻿@model Lab3.Models.Rsvp
+
+<h2>Registration Confirmation</h2>
+
+<p class="alert alert-success">
+    @ViewData["Message"]
+</p>
+
+<ul class="list-group">
+
+    <li class="list-group-item">
+        <strong>Name:</strong> @Model.FullName
+    </li>
+
+    <li class="list-group-item">
+        <strong>Workshop:</strong> @Model.WorkshopTitle
+    </li>
+
+    <li class="list-group-item">
+        <strong>Accommodation Needed:</strong>
+
+        @(Model.NeedsAccommodation ? "Yes" : "No")
+    </li>
+
+</ul>
+
+<br />
+
+<a asp-action="Registrations" class="btn btn-success">
+    View All Registrations
+</a>

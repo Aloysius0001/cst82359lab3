@@ -1,0 +1,37 @@
+﻿@model List<Lab3.Models.Rsvp>
+
+<h2>All Registrations</h2>
+
+@if (Model.Count == 0)
+{
+    <p>No registrations yet.</p>
+}
+else
+{
+    <table class="table table-bordered">
+
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Workshop</th>
+                <th>Accommodation</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.FullName</td>
+                    <td>@item.WorkshopTitle</td>
+                    <td>
+                        @(item.NeedsAccommodation ? "Yes" : "No")
+                    </td>
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+}
