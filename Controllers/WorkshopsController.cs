@@ -1,11 +1,18 @@
-﻿using Lab3.Models;
+﻿using Lab3.Data;
+using Lab3.Models;
 using Microsoft.AspNetCore.Mvc;
+
 
 namespace Lab3.Controllers
 {
     public class WorkshopsController : Controller
     {
-        private static List<Rsvp> registrations = new List<Rsvp>();
+        private readonly ApplicationDbContext _context;
+
+        public WorkshopsController(ApplicationDbContext context)
+        {
+            _context = context;
+        }
 
         public IActionResult Index()
         {
@@ -21,16 +28,18 @@ namespace Lab3.Controllers
         [HttpPost]
         public IActionResult Confirm(Rsvp model)
         {
-            registrations.Add(model);
-
             ViewData["Message"] =
                 $"Thanks for registering, {model.FullName}!";
 
             return View(model);
         }
 
+
+
         public IActionResult Registrations()
         {
+            var registrations = _context.Rsvps.ToList();
+
             return View(registrations);
         }
     }

@@ -1,0 +1,70 @@
+2026-07-13T02:14:16.1686959Z,Updating submodules.,b1d9bcee-a446-4653-b4e2-47f47a5ad06f,0
+2026-07-13T02:14:16.2006556Z,Preparing deployment for commit id 'b7a1e8cc79'.,56b541d2-a78d-47c5-93d4-a45881f52ead,0
+2026-07-13T02:14:16.3100579Z,Running build. Project type: OneDeploy,6819cf61-fb31-4ec2-bc12-69c72c797d0d,0
+2026-07-13T02:14:16.3413070Z,Copying the manifest,229da58b-6bd1-4925-90e7-e32ea1dc2f63,0
+2026-07-13T02:14:16.3725584Z,Clean deploying to C:\home\site\wwwroot,fc5bf385-c9a7-472e-ab0d-0068be6ffe10,0
+2026-07-13T02:14:16.4038092Z,Generating deployment script.,3271f2af-a885-4cd8-8dc7-a43a8ca4a6fd,0
+	2026-07-13T02:14:16.4506883Z,Using the following command to generate deployment script: 'azure site deploymentscript -y --no-dot-deployment -r "C:\local\Temp\zipdeploy\extracted" -o "C:\home\site\deployments\tools" --basic --sitePath "C:\local\Temp\zipdeploy\extracted"'.,,0
+	2026-07-13T02:14:17.7945178Z,Generating deployment script for Web Site,,0
+	2026-07-13T02:14:17.8101239Z,Generated deployment script files,,0
+2026-07-13T02:14:17.8569869Z,Running deployment command...,098361a8-4ef5-4091-baa4-6345d97cb412,0
+	2026-07-13T02:14:17.8726090Z,Command: "C:\home\site\deployments\tools\deploy.cmd",,0
+	2026-07-13T02:14:18.0132436Z,Handling Basic Web Site deployment.,,0
+	2026-07-13T02:14:18.3101257Z,Creating app_offline.htm,,0
+	2026-07-13T02:14:18.3257506Z,KuduSync.NET from: 'C:\local\Temp\zipdeploy\extracted' to: 'C:\home\site\wwwroot',,0
+	2026-07-13T02:14:18.3413820Z,Deleting file: 'hostingstart.html',,0
+	2026-07-13T02:14:18.3570035Z,Copying file: 'appsettings.Development.json',,0
+	2026-07-13T02:14:18.3570035Z,Copying file: 'appsettings.json',,0
+	2026-07-13T02:14:18.3727237Z,Copying file: 'Azure.Core.dll',,0
+	2026-07-13T02:14:18.3882507Z,Copying file: 'Azure.Identity.dll',,0
+	2026-07-13T02:14:18.4038767Z,Copying file: 'dotnet-aspnet-codegenerator-design.dll',,0
+	2026-07-13T02:14:18.4195030Z,Copying file: 'Humanizer.dll',,0
+	2026-07-13T02:14:18.4351284Z,Copying file: 'Lab3.deps.json',,0
+	2026-07-13T02:14:18.4351284Z,Copying file: 'Lab3.dll',,0
+	2026-07-13T02:14:18.4507538Z,Copying file: 'Lab3.exe',,0
+	2026-07-13T02:14:18.4663788Z,Copying file: 'Lab3.pdb',,0
+	2026-07-13T02:14:18.4820044Z,Copying file: 'Lab3.runtimeconfig.json',,0
+	2026-07-13T02:14:18.4976305Z,Copying file: 'Lab3.staticwebassets.endpoints.json',,0
+	2026-07-13T02:14:18.4976305Z,Copying file: 'Microsoft.AspNetCore.Razor.Language.dll',,0
+	2026-07-13T02:14:18.5132560Z,Copying file: 'Microsoft.Bcl.AsyncInterfaces.dll',,0
+	2026-07-13T02:14:18.5288816Z,Copying file: 'Microsoft.Build.dll',,0
+	2026-07-13T02:14:18.5445065Z,Copying file: 'Microsoft.Build.Framework.dll',,0
+	2026-07-13T02:14:18.5601333Z,Copying file: 'Microsoft.CodeAnalysis.AnalyzerUtilities.dll',,0
+	2026-07-13T02:14:18.5601333Z,Copying file: 'Microsoft.CodeAnalysis.CSharp.dll',,0
+	2026-07-13T02:14:18.5757570Z,Copying file: 'Microsoft.CodeAnalysis.CSharp.Features.dll',,0
+	2026-07-13T02:14:18.5913843Z,Copying file: 'Microsoft.CodeAnalysis.CSharp.Workspaces.dll',,0
+	2026-07-13T02:14:18.6070088Z,Copying file: 'Microsoft.CodeAnalysis.dll',,0
+	2026-07-13T02:14:18.6226339Z,Copying file: 'Microsoft.CodeAnalysis.Elfie.dll',,0
+	2026-07-13T02:14:18.6226339Z,Copying file: 'Microsoft.CodeAnalysis.Features.dll',,0
+	2026-07-13T02:14:18.6382598Z,Copying file: 'Microsoft.CodeAnalysis.Razor.dll',,0
+	2026-07-13T02:14:18.6538862Z,Copying file: 'Microsoft.CodeAnalysis.Scripting.dll',,0
+	2026-07-13T02:14:18.6695106Z,Copying file: 'Microsoft.CodeAnalysis.Workspaces.dll',,0
+	2026-07-13T02:14:18.6851372Z,Copying file: 'Microsoft.Data.SqlClient.dll',,0
+	2026-07-13T02:14:18.6851372Z,Copying file: 'Microsoft.Data.Sqlite.dll',,0
+	2026-07-13T02:14:18.7017669Z,Copying file: 'Microsoft.DiaSymReader.dll',,0
+	2026-07-13T02:14:18.7173253Z,Copying file: 'Microsoft.DotNet.Scaffolding.Shared.dll',,0
+	2026-07-13T02:14:18.7173253Z,Copying file: 'Microsoft.EntityFrameworkCore.Abstractions.dll',,0
+	2026-07-13T02:14:18.7329704Z,Copying file: 'Microsoft.EntityFrameworkCore.dll',,0
+	2026-07-13T02:14:18.7485953Z,Copying file: 'Microsoft.EntityFrameworkCore.Relational.dll',,0
+	2026-07-13T02:14:18.7485953Z,Copying file: 'Microsoft.EntityFrameworkCore.Sqlite.dll',,0
+	2026-07-13T02:14:18.7642224Z,Copying file: 'Microsoft.EntityFrameworkCore.SqlServer.dll',,0
+	2026-07-13T02:14:18.7954729Z,Copying file: 'Microsoft.Extensions.Caching.Memory.dll',,0
+	2026-07-13T02:14:18.7954729Z,Copying file: 'Microsoft.Extensions.DependencyInjection.Abstractions.dll',,0
+	2026-07-13T02:14:18.8423491Z,Copying file: 'Microsoft.Extensions.DependencyInjection.dll',,0
+	2026-07-13T02:14:18.8423491Z,Copying file: 'Microsoft.Extensions.DependencyModel.dll',,0
+	2026-07-13T02:14:18.8579737Z,Copying file: 'Microsoft.Extensions.Logging.Abstractions.dll',,0
+	2026-07-13T02:14:18.8735997Z,Copying file: 'Microsoft.Extensions.Logging.dll',,0
+	2026-07-13T02:14:18.8892254Z,Copying file: 'Microsoft.Extensions.Options.dll',,0
+	2026-07-13T02:14:18.9048533Z,Copying file: 'Microsoft.Identity.Client.dll',,0
+	2026-07-13T02:14:18.9048533Z,Copying file: 'Microsoft.Identity.Client.Extensions.Msal.dll',,0
+	2026-07-13T02:14:18.9204787Z,Copying file: 'Microsoft.IdentityModel.Abstractions.dll',,0
+	2026-07-13T02:14:18.9361027Z,Copying file: 'Microsoft.IdentityModel.JsonWebTokens.dll',,0
+	2026-07-13T02:14:18.9517272Z,Copying file: 'Microsoft.IdentityModel.Logging.dll',,0
+	2026-07-13T02:14:18.9517272Z,Omitting next output lines...,,0
+	2026-07-13T02:14:21.0469000Z,Finished successfully.,,0
+2026-07-13T02:14:21.0781506Z,Build completed succesfully.,50b90e0b-9bff-49c3-a7ff-53468f40abb6,0
+2026-07-13T02:14:21.1093980Z,Running post deployment command(s)...,61abb6c3-9567-461f-98cc-68478aea1ce8,0
+2026-07-13T02:14:21.1562771Z,Requesting site restart,e588fe28-34b6-4144-af61-048a4e3055ed,0
+2026-07-13T02:14:21.1875257Z,Requesting site restart. Attempt #1,aa1167b2-b777-4dbc-b0c8-f7a281161a00,0
+2026-07-13T02:14:21.6094169Z,Successfully requested a restart. Attempt #1,f8c38e1c-4bef-460d-ad78-f8f76c571b3e,0
+2026-07-13T02:14:21.6562938Z,Deployment successful.,20d2c11a-4813-4b11-9ec4-bb5cd01b83fc,0

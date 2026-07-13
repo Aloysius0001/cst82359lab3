@@ -1,3 +1,6 @@
+using Microsoft.EntityFrameworkCore;
+using Lab3.Data;
+
 namespace Lab3
 {
     public class Program
@@ -8,6 +11,10 @@ namespace Lab3
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
+            builder.Services.AddDbContext<ApplicationDbContext>(options =>
+                options.UseSqlServer(
+                    builder.Configuration.GetConnectionString("DefaultConnection"),
+                    sqlOptions => sqlOptions.EnableRetryOnFailure()));
 
             var app = builder.Build();
 
@@ -29,6 +36,13 @@ namespace Lab3
             app.MapControllerRoute(
                 name: "default",
                 pattern: "{controller=Home}/{action=Index}/{id?}");
+
+            using (var scope = app.Services.CreateScope())
+            {
+                var services = scope.ServiceProvider;
+
+                SeedData.Initialize(services);
+            }
 
             app.Run();
         }

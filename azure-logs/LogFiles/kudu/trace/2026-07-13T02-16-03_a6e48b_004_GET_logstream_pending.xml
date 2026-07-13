@@ -1,0 +1,6 @@
+<step title="Incoming Request" date="2026-07-13T02:16:03.096" instance="a6e48b" url="/logstream" method="GET" type="request" pid="13560,2,15" Accept-Encoding="identity" Authorization="Bea..." Host="akiberulab4-cdebegdmdzfueqa3.scm.centralus-01.azurewebsites.net" User-Agent="AZURECLI/2.86.0 (MSI)" x-ms-client-request-id="c8d55e95-7e60-11f1-af2b-005056c00008" X-ARR-LOG-ID="c8d55e95-7e60-11f1-af2b-005056c00008" CLIENT-IP="69.156.21.73:65000" X-SITE-DEPLOYMENT-ID="akiberuLab4" WAS-DEFAULT-HOSTNAME="akiberulab4-cdebegdmdzfueqa3.scm.centralus-01.azurewebsites.net" X-Forwarded-Proto="https" X-AppService-Proto="https" X-Forwarded-TlsVersion="1.3" X-WAWS-Unencoded-URL="/logstream" >
+  <step title="Cleanup Xml Logs" date="2026-07-13T02:16:03.096" /><!-- duration: 0ms -->
+  <step title="LogStreamHandler.BeginProcessRequest" date="2026-07-13T02:16:03.111" >
+    <step title="LockFile &apos;C:\home\site\locks\hooks.lock&apos; acquired" date="2026-07-13T02:16:03.143" /><!-- duration: 0ms -->
+    <step title="LockFile &apos;C:\home\site\locks\hooks.lock&apos; released" date="2026-07-13T02:16:03.205" /><!-- duration: 0ms -->
+  </step><!-- duration: 94ms -->
